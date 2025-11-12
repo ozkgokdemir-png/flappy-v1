@@ -1,0 +1,5 @@
+{
+  "name": "güncel okey",
+  "description": "A simple 'Flappy Bird' style game for one or two players on the same screen. Control your bird to fly through pipes and compete for the high score. Built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
